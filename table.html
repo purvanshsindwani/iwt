@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+#grad1 { height: 200px;
+background-color: red; /* For browsers that do not support gradients */
+background-image: linear-gradient(to bottom, red, yellow); }
+</style></head>
+<body>
+<h1>Linear Gradient - Top to Bottom</h1>
+<p>This linear gradient starts red at the top, transitioning to yellow at
+the bottom:</p>
+<div id="grad1"></div>
+<style>
+#grad1 {
+height: 100px;
+background-color: red; /* For browsers that do not support gradients */
+background-image: linear-gradient(35deg, rgb(222, 144, 161), rgb(0, 117, 113)); }
+
+#grad2 {
+height: 100px;
+background-color: red; /* For browsers that do not support gradients */
+background-image: linear-gradient(90deg, red, yellow); }
+
+#grad3 {
+height: 100px;
+background-color: red; /* For browsers that do not support gradients */
+background-image: linear-gradient(180deg, red, yellow); }
+
+#grad4 {
+height: 100px;
+background-color: red; /* For browsers that do not support gradients */
+background-image: linear-gradient(-90deg, red, yellow);
+}
+</style> </head>
+<body>
+<h1>Linear Gradients - Using Different Angles</h1>
+<div id="grad1" style="text-align:center;">0deg</div><br>
+<div id="grad2" style="text-align:center;">90deg</div><br>
+<div id="grad3" style="text-align:center;">180deg</div><br>
+<div id="grad4" style="text-align:center;">-90deg</div>
+</body> </html>

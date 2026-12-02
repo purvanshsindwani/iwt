@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | Online College Course Portal</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header>
+    <h1>Contact and Enrollment</h1>
+    <p>Take the next step in your learning journey.</p>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="courses.html">Courses</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+    <hr>
+</header>
+
+<main>
+    <section>
+        <h2>How to Get Started</h2>
+        <ol>
+            <li>Explore the available courses.</li>
+            <li>Choose your preferred subject.</li>
+            <li>Complete the enquiry form below.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Course Enquiry Form</h2>
+
+        <form action="#" method="get">
+            <p>
+                <label for="name">Full Name *</label><br>
+                <input type="text" id="name" name="name"
+                       minlength="2" maxlength="60" required>
+            </p>
+
+            <p>
+                <label for="email">Email Address *</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="course">Select Course *</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Choose a course --</option>
+                    <option>Computer Science Fundamentals</option>
+                    <option>HTML and Web Development</option>
+                    <option>Introduction to Data Science</option>
+                    <option>Cybersecurity Fundamentals</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Your Question</label><br>
+                <textarea id="message" name="message"
+                          rows="5" cols="35"
+                          maxlength="500"></textarea>
+            </p>
+
+            <button type="submit">Submit Enquiry</button>
+            <button type="reset">Clear Form</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>Who can explore these courses?</summary>
+            <p>Students and beginners interested in learning new skills.</p>
+        </details>
+
+        <details>
+            <summary>Does the form save my information?</summary>
+            <p>No. This is a static HTML project without a backend.</p>
+        </details>
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <pOnline College Course Portal</p>
+    <a href="index.html">Back to Home</a>
+</footer>
+
+</body>
+</html>
